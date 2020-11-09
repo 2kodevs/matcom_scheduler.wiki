@@ -59,6 +59,6 @@ This is the method that handle the `/done` command. Its behavior is described in
 This last method handle the `/cancel` command and its function is simply stop the configuration.
 
 ## Handler
-Finally yo can see the [config_handler](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py#L136-L151). Note that this is a [ConversationHandler](https://python-telegram-bot.readthedocs.io/en/stable/telegram.ext.conversationhandler.html), read the `python-telegram-bot` doc to know how it work.
+Finally you can see the [config_handler](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py#L136-L151). Note that this is a [ConversationHandler](https://python-telegram-bot.readthedocs.io/en/stable/telegram.ext.conversationhandler.html), read the `python-telegram-bot` doc to know how it work.
 
 
