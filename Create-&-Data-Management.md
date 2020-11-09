@@ -1,6 +1,6 @@
 The [`/create`](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/create.py) command tries to make the current chat available for [configuration](https://github.com/2kodevs/matcom_scheduler/wiki/Config-handler) by the administrator that trigger this handler. Is helpful to understand how we manage our data, so that's what this wiki is about.
 
-`python-telegram-bot` allow us to save wherever data we need to save in some dictionaries in a [`CallbackContext`](https://python-telegram-bot.readthedocs.io/en/latest/telegram.ext.callbackcontext.html) object. These dictionaries are named `chat_data` and `user_data`. 
+`python-telegram-bot` allow us to save wherever data we need to save in some dictionaries in a [`CallbackContext`](https://python-telegram-bot.readthedocs.io/en/latest/telegram.ext.callbackcontext.html) object. These dictionaries are named `chat_data`, `user_data` and `bot_data`. 
 
 > Read the [docs](https://github.com/python-telegram-bot/python-telegram-bot/wiki) of `python-telegram-bot` for details about `python-telegram-bot` objects and features.
 
