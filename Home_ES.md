@@ -1,0 +1,10 @@
+Bienvenido(a) a la wiki de **Matcom Scheduler**(MS). Esta wiki pretende servir de ayuda para el uso, instalación, e ilustración de los detalles de implementación de la aplicación. Esto es lo que debes seguir si deseas saber como funciona MS, especialmente cómo instalarlo, configurarlo y usarlo.
+
+Si encuentras algún problema, puedes abrir un [issue](https://github.com/2kodevs/matcom_scheduler/issues), el equipo de desarrollo responderá lo antes posible.
+
+Si el [README](https://github.com/2kodevs/matcom_scheduler/blob/main/README.md) no es suficiente para ti para saber cómo instalar el proyecto, por favor comprueba la guía [setting up](https://github.com/2kodevs/matcom_scheduler/wiki/setup). Podrás encontrar todas las páginas wiki importantes en nuestra barra lateral, en el lado derecho de la pantalla. Sugerimos empezar desde arriba, pero siéntete libre de leer cualquiera que te parezca interesante, esta wiki está pensada para aquellas personas que quieran saber cómo funciona MS o quieran hacerles cambios. 
+
+No tenemos una guía de contribución todavía, pero el proyecto es de código abierto ([MIT license](https://github.com/2kodevs/matcom_scheduler/blob/main/LICENSE)), así que bifúrquelo (Fork) si quiere mejorarlo y no olvide hacernos un pull request si quiere contribuir, estaremos agradecidos por ello. Como podrás apreciar, MS está especialmente diseñado para aceptar y motivar mejoras y personalización de su modelo backend, revisa su [wiki](https://github.com/2kodevs/matcom_scheduler/wiki/model) para más información.  
+
+Si necesita más ayuda, por favor revisa nuestros grupos de soporte, los cuales podrás usar para todas las preguntas y dificultades técnicas que le surjan. Encuentra como alcanzarnos en la wiki [Contact](https://github.com/2kodevs/matcom_scheduler/wiki/contact) wiki.
+ 
