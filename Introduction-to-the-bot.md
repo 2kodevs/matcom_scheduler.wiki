@@ -69,24 +69,24 @@ This submodule contains the handlers or `commands`. Each command has a wiki page
 If you want to add a new handler, please follow the following steps:
 
 1. Create a `my_command.py` in `src/bot/handlers` or in `src\bot\handlers` for Windows users. We'll refer to the work within this file from now on.
-1. Create a function that serves as callback for the command, i.e what you want the bot to do, as this:
+2. Create a function that serves as callback for the command, i.e what you want the bot to do, as this:
 ```python
 def my_command_callback(update, context):
     # Your code ...
 ```
 > Read the [docs](https://github.com/python-telegram-bot/python-telegram-bot/wiki) of `python-telegram-bot` to know how to interact with the Telegram API
 
-1. Add: 
+3. Add: 
 ```python
 from telegram.ext import CommandHandler
 ```
 
-1. Create a `CommandHandler` object than can be exported as this:
+4. Create a `CommandHandler` object than can be exported as this:
 ```python
 my_command_handler = CommandHandler('my_command', my_command_callback)
 ```
 
-1. Update `src/bot/handlers/__init__.py` with your new command:
+5. Update `src/bot/handlers/__init__.py` with your new command:
 
 ```python
 bot_handlers = [
