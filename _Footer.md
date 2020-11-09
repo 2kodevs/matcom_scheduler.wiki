@@ -1,0 +1,1 @@
+Wiki of **Matcom Scheduler** © Copyright 2019-2020 – Licensed by [2kodevs](https://github.com/2kodevs)
