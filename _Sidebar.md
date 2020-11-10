@@ -6,7 +6,7 @@
 # Bot
 
 1. [Introduction to the bot](https://github.com/2kodevs/matcom_scheduler/wiki/Introduction-to-the-bot)
-1. [start-help](https://github.com/2kodevs/matcom_scheduler/wiki/start-&-help)
+1. [start-help](https://github.com/2kodevs/matcom_scheduler/wiki/Start-&-Help-Handlers)
 1. [create](https://github.com/2kodevs/matcom_scheduler/wiki/Create-&-Data-Management)
 1. [config](https://github.com/2kodevs/matcom_scheduler/wiki/Config-handler)
 1. [vote-register](https://github.com/2kodevs/matcom_scheduler/wiki/vote)
