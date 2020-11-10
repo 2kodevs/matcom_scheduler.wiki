@@ -26,7 +26,7 @@ The code related to the vote and register commands can be find in the [vote.py](
 ## [vote_register](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py#L46-L63)
 This method is the one that handles the registration process descrived in [step-1](https://github.com/2kodevs/matcom_scheduler/wiki/Vote-and-Regiter-handler#step-1-registration).
 
-## [vote_selection_handler](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py#L65-L77) and [vote_selection_callback](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py#L79-L90) 
+## [vote_selection_handler](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py#L65-L77) and [vote_selection_callback](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py#L79-L93) 
 This methods are the beginning of the [step-2](https://github.com/2kodevs/matcom_scheduler/wiki/Vote-and-Regiter-handler#step-2-vote). They handle the group discussion selection and the initialization of the vote message content.
 
 ## [voting_callback](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py#L95-L153)
