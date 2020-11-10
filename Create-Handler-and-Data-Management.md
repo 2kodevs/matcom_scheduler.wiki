@@ -8,7 +8,7 @@ The data we save is:
 
 * `chat_data['active']`    : `True` if a chat group has a active discussion, `False` otherwise.
 * `chat_data['manager']`   : User id of the user that start the discussion of the chat, and the one who configures it
-* `chat_data['model']`     : Current [model](https://github.com/2kodevs/matcom_scheduler/wiki/model)
+* `chat_data['model']`     : Current [model](https://github.com/2kodevs/matcom_scheduler/wiki/Model)
 * `chat_data['voters']`    : Dict of `user_id : vote`. `vote` is `None` if the user with user ID `user_id` is registered in the discussion but isn't voted yet. 
 * `user_data['owner']`     : Contain the chat IDs of the chats of which the user is manager
 * `user_data['options']`   : List of the options which order will be discussed
