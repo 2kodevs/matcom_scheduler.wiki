@@ -44,7 +44,7 @@ Once you provide the chat that you want to configure, this method check if you a
 While you are in addition mode this method manage your options, and send a notification every time that you send a correct one.
 
 ## [del_options](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py#L65-L85):
-Just as the previous method, while you are in delete mode this method manage your options, and send a notification every time that you send an option, even if the option is unknown. Also as mentioned [here](https://github.com/2kodevs/matcom_scheduler/wiki/Config-handler#deletion-mode) if you don't have options to delete automatically change to add mode.
+Just as the previous method, while you are in delete mode this method manage your options, and send a notification every time that you send an option, even if the option is unknown. Also as mentioned [here](https://github.com/2kodevs/matcom_scheduler/wiki/Config-handler#delete-mode) if you don't have options to delete automatically change to add mode.
 
 ## [add_command](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py#L87-L92):
 This method simply handle the `/add` command, and change to add mode.
