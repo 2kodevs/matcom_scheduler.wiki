@@ -1,7 +1,7 @@
 This is a private handler for the configuration of your groups discussions. This wiki show the configuration pipeline.
 
 ## Step 1: Available chats
-Once you use the [create](https://github.com/2kodevs/matcom_scheduler/wiki/create) command in a group successfully, you automatically become the manager of that group and get the responsibility of configuring that group discussion.
+Once you use the [create](https://github.com/2kodevs/matcom_scheduler/wiki/Create-Handler-and-Data-Management) command in a group successfully, you automatically become the manager of that group and get the responsibility of configuring that group discussion.
 
 All the groups in which you are the manager will be listed as an option when you use `/config` command.
 
