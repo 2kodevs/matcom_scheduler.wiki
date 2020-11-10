@@ -24,13 +24,13 @@ The `confirm option` is only available when all options added during the configu
 The code related to the vote and register commands can be find in the [vote.py](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py). This section will explain the key methods of the [vote.py](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py) do.
 
 ## [vote_register](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py#L46-L63)
-This method is the one that handles the registration process descrived in [step-1](https://github.com/2kodevs/matcom_scheduler/wiki/vote#step-1-registration).
+This method is the one that handles the registration process descrived in [step-1](https://github.com/2kodevs/matcom_scheduler/wiki/Vote-and-Regiter-handler#step-1-registration).
 
 ## [vote_selection_handler](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py#L65-L77) and [vote_selection_callback](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py#L79-L90) 
-This methods are the beginning of the [step-2](https://github.com/2kodevs/matcom_scheduler/wiki/vote#step-2-vote). They handle the group discussion selection and the initialization of the vote message content.
+This methods are the beginning of the [step-2](https://github.com/2kodevs/matcom_scheduler/wiki/Vote-and-Regiter-handler#step-2-vote). They handle the group discussion selection and the initialization of the vote message content.
 
 ## [voting_callback](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py#L95-L153)
-This methods is the one that handles the rest of [step-2](https://github.com/2kodevs/matcom_scheduler/wiki/vote#step-2-vote) and thus the application of the different options attached to the message. This is done using the inline buttons and callbacks query wich have the information related to the change aplied to the vote message content. Due to the callback nature of the options it is possible that votes lose relevance to the group discussion(for example: the discussion has ended) and there for be invalidated.
+This methods is the one that handles the rest of [step-2](https://github.com/2kodevs/matcom_scheduler/wiki/Vote-and-Regiter-handler#step-2-vote) and thus the application of the different options attached to the message. This is done using the inline buttons and callbacks query wich have the information related to the change aplied to the vote message content. Due to the callback nature of the options it is possible that votes lose relevance to the group discussion(for example: the discussion has ended) and there for be invalidated.
 
 ## [handlers](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/vote.py#L157-L160)
 Last variables correspond to the handlers used to manage the process, one for each of the previous mentioned methods. Those handlers are [CallbackQueryHandler](https://python-telegram-bot.readthedocs.io/en/stable/telegram.ext.callbackqueryhandler.html) and [CommandHandler](https://python-telegram-bot.readthedocs.io/en/stable/telegram.ext.commandhandler.html) handlers classes from the [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) package.
