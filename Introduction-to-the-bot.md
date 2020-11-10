@@ -2,7 +2,7 @@ In this section of the wiki you will see the structure of the app relative to th
 
 ## Modules
 
-There is two main modules in src folder: `bot` and `model`. The last one will be described in its [wiki](https://github.com/2kodevs/matcom_scheduler/wiki/model). This subsection goes about `bot` and its submodule `handlers`.
+There is two main modules in src folder: `bot` and `model`. The last one will be described in its [wiki](https://github.com/2kodevs/matcom_scheduler/wiki/Model). This subsection goes about `bot` and its submodule `handlers`.
 
 ### Bot
 
@@ -106,6 +106,6 @@ bot_handlers = [
 ]
 ```
 
-And now you have a fully functional new command. Remember to update the `/help` command of the bot with your new command. For details on how to do this, check the [help](https://github.com/2kodevs/matcom_scheduler/wiki/start-help) wiki.
+And now you have a fully functional new command. Remember to update the `/help` command of the bot with your new command. For details on how to do this, check the [help](https://github.com/2kodevs/matcom_scheduler/wiki/Start-&-Help-Handlers) wiki.
 
 Remember to read the [docs](https://github.com/python-telegram-bot/python-telegram-bot/wiki) of `python-telegram-bot` to know how to interact with the Telegram API and for learn about more complex handlers
