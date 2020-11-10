@@ -10,9 +10,8 @@
 1. [create](https://github.com/2kodevs/matcom_scheduler/wiki/Create-&-Data-Management)
 1. [config](https://github.com/2kodevs/matcom_scheduler/wiki/Config-handler)
 1. [vote-register](https://github.com/2kodevs/matcom_scheduler/wiki/vote)
-1. [list](https://github.com/2kodevs/matcom_scheduler/wiki/list)
-1. [close](https://github.com/2kodevs/matcom_scheduler/wiki/close)
-1. [cancel](https://github.com/2kodevs/matcom_scheduler/wiki/cancel)
+1. [List, Cancel and Close Handlers](https://github.com/2kodevs/matcom_scheduler/wiki/List,-Cancel-and-Close-Handlers)
+1. [models and list_models](https://github.com/2kodevs/matcom_scheduler/wiki/Models-and-List_Models-Handlers)
 
 # Model
 
