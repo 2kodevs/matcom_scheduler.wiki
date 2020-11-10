@@ -1,0 +1,1 @@
+Reach our [support group](https://t.me/matcom_scheduler_bot_support) for questions and feedback. 
