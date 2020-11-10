@@ -1,4 +1,4 @@
-Every Telegram bot have a start and help commands. For its simplicity, you can look at its implementations to make your own commands.
+Every Telegram bot has a start and help commands. For its simplicity, you can look at its implementations to make your own commands.
 
 In this app, the `/start` and `/help` commands match. So we'll refer to these two as one: `start`.
 
