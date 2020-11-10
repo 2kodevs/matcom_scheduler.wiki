@@ -28,6 +28,6 @@ token=<Your Token Here>
 
 ***
 
-Now you should have everything your need to run your bot with the features and likes of the Matcom Scheduler bot, please, don't forget to star the repo ;) and to share your thoughts with us using the [Contact](https://github.com/2kodevs/matcom_scheduler/wiki/contact) info.
+Now you should have everything your need to run your bot with the features and likes of the Matcom Scheduler bot, please, don't forget to star the repo ;) and to share your thoughts with us using the [Contact](https://github.com/2kodevs/matcom_scheduler/wiki/Contact) info.
 
 Check the README to see an example of the execution of the app.
