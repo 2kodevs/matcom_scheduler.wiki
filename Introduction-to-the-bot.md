@@ -25,7 +25,7 @@ Leave it as:
 self.updater = Updater(self.token, use_context=True)
 ```
 
-We don't recommend disabling data persistence as this is the guarantee that the bot will not have any unexpected behavior or malfunction due to data loss. 
+We don't recommend disabling data persistence as this is the guarantee that the bot will not has any unexpected behavior or malfunction due to data loss. 
 
 > Keep in mind that without persistence, all data is saved in RAM and if the bot ever has a network or server problem, this data will be loss.
 
