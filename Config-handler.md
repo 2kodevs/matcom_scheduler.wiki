@@ -35,16 +35,16 @@ In any moment of the process you can use `/cancel` and stop configuration.
 Navigating through the project files you can find the implementation of this handler in [config.py](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py). This second section pretend to explain what the methods listed there do.
 
 ## [config](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py#L24-L39):
-This is the entry point of the configuration process, when you use `/config` command this method is triggered and the [step-1](https://github.com/2kodevs/matcom_scheduler/wiki/config#step-1-available-chats) begins.
+This is the entry point of the configuration process, when you use `/config` command this method is triggered and the [step-1](https://github.com/2kodevs/matcom_scheduler/wiki/Config-handler#step-1-available-chats) begins.
 
 ## [select](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py#L41-L55):
-Once you provide the chat that you want to configure, this method check if you are the manager of the chat. If you are the manager then the [step-2](https://github.com/2kodevs/matcom_scheduler/wiki/config#step-2-addingdeleting-options) begins, else the process will fail.
+Once you provide the chat that you want to configure, this method check if you are the manager of the chat. If you are the manager then the [step-2](https://github.com/2kodevs/matcom_scheduler/wiki/Config-handler#step-2-addingdeleting-options) begins, else the process will fail.
 
 ## [add_options](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py#L57-L63):
 While you are in addition mode this method manage your options, and send a notification every time that you send a correct one.
 
 ## [del_options](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py#L65-L85):
-Just as the previous method, while you are in delete mode this method manage your options, and send a notification every time that you send an option, even if the option is unknown. Also as mentioned [here](https://github.com/2kodevs/matcom_scheduler/wiki/config#deletion-mode) if you don't have options to delete automatically change to add mode.
+Just as the previous method, while you are in delete mode this method manage your options, and send a notification every time that you send an option, even if the option is unknown. Also as mentioned [here](https://github.com/2kodevs/matcom_scheduler/wiki/Config-handler#deletion-mode) if you don't have options to delete automatically change to add mode.
 
 ## [add_command](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py#L87-L92):
 This method simply handle the `/add` command, and change to add mode.
@@ -53,7 +53,7 @@ This method simply handle the `/add` command, and change to add mode.
 Just as the previous method, this one handle the `/del` command, and change to deletion mode only if there are options to delete.
 
 ## [done_command](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py#L110-L128):
-This is the method that handle the `/done` command. Its behavior is described in [step-3](https://github.com/2kodevs/matcom_scheduler/wiki/config#step-3-save-the-configuration).
+This is the method that handle the `/done` command. Its behavior is described in [step-3](https://github.com/2kodevs/matcom_scheduler/wiki/Config-handler#step-3-save-the-configuration).
 
 ## [cancel_config](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/handlers/config.py#L130-L133):
 This last method handle the `/cancel` command and its function is simply stop the configuration.
