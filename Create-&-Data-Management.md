@@ -6,7 +6,7 @@ The [`/create`](https://github.com/2kodevs/matcom_scheduler/blob/main/src/bot/ha
 
 The data we save is:
 
-* `chat_data['active']`    : `True` if a chat group have a active discussion, `False` otherwise.
+* `chat_data['active']`    : `True` if a chat group has a active discussion, `False` otherwise.
 * `chat_data['manager']`   : User id of the user that start the discussion of the chat, and the one who configures it
 * `chat_data['model']`     : Current [model](https://github.com/2kodevs/matcom_scheduler/wiki/model)
 * `chat_data['voters']`    : Dict of `user_id : vote`. `vote` is `None` if the user with user ID `user_id` is registered in the discussion but isn't voted yet. 
