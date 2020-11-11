@@ -1,1 +1,0 @@
-go to [set-up](Setting-up)
