@@ -1,6 +1,6 @@
 In this wiki you will know what a model is, and how to create a new one.
 
-A model is a object that process the votes or calendars proposed by the users that take part to the discussion with [this](https://github.com/2kodevs/matcom_scheduler/wiki/Vote-and-Regiter-handler) and return a calendar what would represents the consensus of the discussion.
+A model is a object that process the votes or calendars proposed by the users that take part to the discussion with [this](https://github.com/2kodevs/matcom_scheduler/wiki/Vote-and-Regiter-handler) and return a calendar that would represents the consensus of the discussion.
 
 A abstract class named [`BaseModel`](https://github.com/2kodevs/matcom_scheduler/blob/main/src/model/base.py) was created to support the creations of several models. 
 
