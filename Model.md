@@ -9,5 +9,5 @@ The methods that you need to implement to create a new model are `distance` and 
 Now the steps to create a new model:
 
 1. Create a `my_model.py` in `src/model` or in `src\model` for Windows users. We'll refer to the work within this file from now on.
-1. Create a class that inherits from `BaseModel`. See [Positions](https://github.com/2kodevs/matcom_scheduler/blob/main/src/model/model.py) model for a good example. Pay attention to the way the docstring is written. You must respect that if you want your model description displayed nicely by the output of the `/models` command.
-1. Implement `distance` and `merge` functions
+2. Create a class that inherits from `BaseModel`. See [Positions](https://github.com/2kodevs/matcom_scheduler/blob/main/src/model/dea_ar_model.py) model for a good example. Pay attention to the way the docstring is written. You must respect that if you want your model description displayed nicely by the output of the `/models` command.
+3. Implement `solve` function.
